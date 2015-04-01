@@ -3,15 +3,15 @@ Welcome to the zabbix_tool wiki!
 
 *CONFIG  FILE*
 
-```
 cat ~/.zabbix_tool.cfg
+```shell
 ZABBIX_TOOL=/usr/local/bin/zabbix_tool
 SCREEN_CREATOR=/usr/local/bin/screen_creator
 ```
 
 *SCRIPT*
 
-```
+```shell
 #! /bin/sh
 
 if [ -f ~/.zabbix_tool.cfg ]
