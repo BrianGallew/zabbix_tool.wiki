@@ -1,7 +1,7 @@
 Welcome to the zabbix_tool wiki!
 
 
-** Screen Creator **
+**Screen Creator**
 Below is an example of how you might use the screen_creator tool to create a screen that consists of multiple hosts and multiple graphs for each host.  There is a config file for this script that sets the location of the zabbix_tool and screen_creator binaries.  The script will fail if that config file does not exist.
 
 *CONFIG  FILE*
