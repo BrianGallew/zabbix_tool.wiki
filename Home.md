@@ -3,14 +3,14 @@ Welcome to the zabbix_tool wiki!
 # Screen Creator Usage Example
 
 * CONFIG  FILE *
-    
+`    
     cat ~/.zabbix_tool.cfg
     ZABBIX_TOOL=/usr/local/bin/zabbix_tool
     SCREEN_CREATOR=/usr/local/bin/screen_creator
-
+`
 
 * SCRIPT *
-
+`
     #! /bin/sh
     if [ -f ~/.zabbix_tool.cfg ]
       then
@@ -57,3 +57,4 @@ Welcome to the zabbix_tool wiki!
         ${SCREEN_CREATOR} --hsize="${HSIZE}" --vsize="$HEIGHT" --width="${GRAPHWIDTH}" --height ${GRAPHHEIGHT} --add-all-host "$HOST" --filter "${GRAPHSIX}" "${SCREENNAME}";
         let HEIGHT+=1
       done;
+`
